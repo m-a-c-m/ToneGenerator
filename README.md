@@ -1,6 +1,6 @@
-# 〰️ Tone Generator — Generador de tonos puros
+# Tone Generator — Free Online Tool
 
-**Free Audio Tone Generator.** Generate pure audio tones in 4 waveforms (sine, square, sawtooth, triangle), across the full human-audible frequency range (20-20,000Hz) and up to 60 seconds, downloadable as WAV. No sign-up, no ads, 100% client-side.
+**Tone Generator.** Generate pure tones at any frequency and waveform, listen or download as WAV. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/tone-generator](https://miguelacm.es/tools/tone-generator)
 
@@ -13,13 +13,9 @@
 
 ## ✨ Features
 
-- **4 formas de onda / 4 waveforms:** sine, square, sawtooth, triangle
-- **Rango completo / Full range:** 20Hz to 20,000Hz, the entire audible spectrum
-- **Descarga WAV / WAV download:** up to 60 seconds per tone
-- **Web Audio API:** generated natively, no external dependencies
-- **Sin servidor / Zero server:** Everything runs in the browser — nothing is ever uploaded
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **🎚️ Any frequency:** Sine, square, sawtooth and triangle waves from 1 Hz up.
+- **💾 WAV export:** Download exactly what you hear as a WAV file.
+- **🔒 100% private:** Synthesized locally with the Web Audio API.
 
 ---
 
@@ -45,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/tone-generator
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/tone-generator"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Generador de Tonos de Audio Online Gratis — Seno, Cuadrada, Sierra, Triángulo — miguelacm.es"
+  title="Tone Generator — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -62,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/tone-generator
 
 ```html
 <a href="https://miguelacm.es/tools/tone-generator" target="_blank" rel="noopener">
-  Generador de tonos de audio gratis por MACM
+  Tone Generator — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -74,7 +68,7 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/tone-generator
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |
